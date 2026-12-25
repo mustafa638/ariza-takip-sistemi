@@ -1,0 +1,20 @@
+{
+  "name": "ServisMasası — Teknik Operasyon ve Arıza Takip",
+  "short_name": "ServisMasası",
+  "description": "Kurumsal teknik servis, arıza bildirimi, cihaz envanteri, periyodik bakım ve 1'e 1 canlı mesajlaşma platformu.",
+  "start_url": "index.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#091020",
+  "theme_color": "#091020",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "assets/img/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
