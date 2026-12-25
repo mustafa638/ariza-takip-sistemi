@@ -32,3 +32,24 @@ ariza_projesi/
 1. **XAMPP Control Panel** üzerinden **Apache** ve **MySQL** servislerini başlatın.
 2. Tarayıcıda `http://localhost/ariza_projesi/` adresini açın.
 3. `ariza_sistemi` veritabanı ve `database/database.sql` içindeki 19 tablo ilk açılışta veri kaybı olmadan otomatik olarak hazırlanır (isteğe bağlı olarak phpMyAdmin üzerinden `database/database.sql` dosyasını manuel de içe aktarabilirsiniz).
+# 🛠️ Arıza Takip Sistemi (Fault Tracking System)
+
+PHP, MySQL ve Bootstrap 5 kullanılarak geliştirilmiş, rol bazlı yetkilendirmeye sahip web tabanlı arıza kayıt ve yönetim portalı.
+
+## 🚀 Özellikler
+
+- **Rol Bazlı Yetkilendirme:** Kullanıcı (Öğrenci), Teknisyen ve Admin rolleri için ayrı arayüzler ve yetki seviyeleri.
+- **Kullanıcı Yönetimi:** Kayıt olma, giriş yapma, şifre sıfırlama, profil ayarları ve profil fotoğrafı yükleme.
+- **Arıza Talebi Oluşturma ve Takip:** Kullanıcıların dinamik kategoriler üzerinden yeni arıza kaydı açabilmesi ve kayıtlarının durumunu (Beklemede, İşlemde, Çözüldü vb.) anlık takip edebilmesi.
+- **Yönetici Paneli (Admin):** Bekleyen işlerin durum güncellemesi, tüm arıza kayıtlarının listelenmesi, dinamik kategori yönetimi ve destek talepleri yönetimi.
+- **Raporlama:** Sistemdeki arıza kayıtlarına ait özet verilerin ve istatistiklerin görüntülenmesi.
+- **Modern Arayüz:** Bootstrap 5 ile tüm cihazlara uyumlu (responsive) tasarım.
+
+## 💻 Kullanılan Teknolojiler
+
+- **Backend:** PHP (PDO)
+- **Veritabanı:** MySQL
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5
+- **Geliştirme Ortamı:** XAMPP, Visual Studio Code
+
+
